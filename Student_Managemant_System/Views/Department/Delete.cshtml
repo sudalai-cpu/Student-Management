@@ -1,0 +1,65 @@
+﻿@model Department
+
+
+<div class="container mt-4">
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-sm">
+                <div class="card-header">
+                    <h4 class="mb-0">Delete Department</h4>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="col-md-4 text-center">
+
+                        @if (!string.IsNullOrEmpty(Model.Logo))
+                        {
+                            <img src="@Model.Logo"
+                                 alt="Department Logo"
+                                 class="img-fluid rounded border mb-3" />
+                        }
+                        else
+                        {
+                            <div class="border rounded p-5 bg-light">
+                                No Logo
+                            </div>
+                        }
+
+                    </div>
+
+                    <form asp-action="Delete" method="post" enctype="multipart/form-data">
+
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label"> </label>
+
+                            <input asp-for="Name" class="form-control" disabled />
+                            
+                        </div>
+
+                        
+
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-danger">
+                                Delete
+                            </button>
+
+                            <a asp-action="Index" class="btn btn-secondary">
+                                Back
+                            </a>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+@section scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

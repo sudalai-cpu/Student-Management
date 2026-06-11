@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StudentManagement.Application/StudentManagement.Application.csproj" Id="36a83d79-9d92-4fbc-b9ea-5a9d99210cc5" />
+  <Project Path="StudentManagement.Domain/StudentManagement.Domain.csproj" Id="21c6f893-0e44-46b4-a982-92a261e22c4e" />
+  <Project Path="StudentManagement.Infratructure/StudentManagement.Infratructure.csproj" Id="46882856-5048-4e39-bac4-3955866c5d0c" />
+  <Project Path="Student_Managemant_System/StudentManagement.web.csproj" />
+</Solution>
